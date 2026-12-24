@@ -1,0 +1,175 @@
+{
+  "scenarios": 20,
+  "passed": 20,
+  "results": [
+    {
+      "scenario": "normal",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "four_failures",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "five_failures",
+      "expected": [
+        "AUTH_BURST"
+      ],
+      "actual": [
+        "AUTH_BURST"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "ten_minute_boundary",
+      "expected": [
+        "AUTH_BURST"
+      ],
+      "actual": [
+        "AUTH_BURST"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "outside_window",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "success_after_five",
+      "expected": [
+        "AUTH_BURST",
+        "AUTH_SUCCESS_AFTER_FAILURES"
+      ],
+      "actual": [
+        "AUTH_BURST",
+        "AUTH_SUCCESS_AFTER_FAILURES"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "success_after_four",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "success_resets",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "different_account",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "different_ip",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "different_asset",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "malware",
+      "expected": [
+        "MALWARE_SIGNAL"
+      ],
+      "actual": [
+        "MALWARE_SIGNAL"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "privilege",
+      "expected": [
+        "PRIVILEGE_CHANGE"
+      ],
+      "actual": [
+        "PRIVILEGE_CHANGE"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "service_error_only",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "scenario": "combined",
+      "expected": [
+        "AUTH_BURST",
+        "AUTH_SUCCESS_AFTER_FAILURES",
+        "MALWARE_SIGNAL",
+        "PRIVILEGE_CHANGE"
+      ],
+      "actual": [
+        "AUTH_BURST",
+        "AUTH_SUCCESS_AFTER_FAILURES",
+        "MALWARE_SIGNAL",
+        "PRIVILEGE_CHANGE"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "out_of_order",
+      "expected": [
+        "AUTH_BURST"
+      ],
+      "actual": [
+        "AUTH_BURST"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "case_normalization",
+      "expected": [
+        "AUTH_BURST"
+      ],
+      "actual": [
+        "AUTH_BURST"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "source_mismatch_success",
+      "expected": [
+        "AUTH_BURST"
+      ],
+      "actual": [
+        "AUTH_BURST"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "late_success",
+      "expected": [
+        "AUTH_BURST"
+      ],
+      "actual": [
+        "AUTH_BURST"
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "detail_not_a_detection",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    }
+  ],
+  "limitations": "Cen\u00e1rios sint\u00e9ticos criados com as regras; n\u00e3o medem detec\u00e7\u00e3o de ataques reais nem acur\u00e1cia da IA."
+}
