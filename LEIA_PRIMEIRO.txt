@@ -1,0 +1,17 @@
+CYBERSHIELD AI 1.1 — MONIR SAYJARI
+
+1. Encerre o servidor da versao anterior (Ctrl+C na janela preta).
+2. Extraia este ZIP em uma pasta nova. Nao apague a versao anterior.
+3. Abra CyberShield_AI e de dois cliques em INICIAR.bat.
+4. Se o navegador nao abrir, acesse http://127.0.0.1:8790.
+5. Clique em Carregar exemplos: 11 eventos e 4 alertas.
+6. Abra o Ollama que ja possui e investigue o alerta critico #2.
+7. Clique em Solicitar revisao com Ollama e confira a orientacao.
+8. Execute TESTAR.bat (71 testes) e AVALIAR.bat (20 cenarios).
+
+A orientacao da IA deve ser compativel com a regra; caso contrario,
+aparecera Somente regras. Nenhum registro e alterado pela IA.
+
+Nao instale Node.js, Docker ou bibliotecas Python. O Ollama e opcional.
+Mantenha o terminal aberto durante o uso; Ctrl+C encerra o servidor.
+Use apenas dados ficticios ou autorizados. Nao e um SIEM de producao.
