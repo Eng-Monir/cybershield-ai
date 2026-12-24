@@ -1,0 +1,7 @@
+timestamp,event_type,source_ip,account,asset,detail
+2026-12-22T13:00:00+00:00,login_failed,198.51.100.80,operador.demo,vpn-demo,Evento simulado.
+2026-12-22T13:01:00+00:00,login_failed,198.51.100.80,operador.demo,vpn-demo,Evento simulado.
+2026-12-22T13:02:00+00:00,login_failed,198.51.100.80,operador.demo,vpn-demo,Evento simulado.
+2026-12-22T13:03:00+00:00,login_failed,198.51.100.80,operador.demo,vpn-demo,Evento simulado.
+2026-12-22T13:04:00+00:00,login_failed,198.51.100.80,operador.demo,vpn-demo,Evento simulado.
+2026-12-22T13:06:00+00:00,privilege_changed,198.51.100.80,operador.demo,vpn-demo,Evento simulado.

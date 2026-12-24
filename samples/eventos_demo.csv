@@ -1,0 +1,12 @@
+timestamp,event_type,source_ip,account,asset,detail
+2026-12-22T12:00:00+00:00,login_failed,192.0.2.10,analista.demo,portal-demo,Falha de autenticação simulada.
+2026-12-22T12:01:00+00:00,login_failed,192.0.2.10,analista.demo,portal-demo,Falha de autenticação simulada.
+2026-12-22T12:02:00+00:00,login_failed,192.0.2.10,analista.demo,portal-demo,Falha de autenticação simulada.
+2026-12-22T12:03:00+00:00,login_failed,192.0.2.10,analista.demo,portal-demo,Falha de autenticação simulada.
+2026-12-22T12:04:00+00:00,login_failed,192.0.2.10,analista.demo,portal-demo,Falha de autenticação simulada.
+2026-12-22T12:05:00+00:00,login_success,192.0.2.10,analista.demo,portal-demo,Sucesso após falhas; verificar legitimidade.
+2026-12-22T12:06:00+00:00,file_access,198.51.100.20,leitor.demo,arquivos-demo,Evento simulado.
+2026-12-22T12:08:00+00:00,malware_detected,203.0.113.7,usuario.demo,estacao-demo,Sinal de proteção simulado.
+2026-12-22T12:12:00+00:00,privilege_changed,192.0.2.80,admin.demo,diretorio-demo,Evento simulado.
+2026-12-22T12:13:00+00:00,service_error,192.0.2.33,servico.demo,app-demo,Evento simulado.
+2026-12-22T12:15:00+00:00,login_success,198.51.100.20,leitor.demo,arquivos-demo,Evento simulado.
